@@ -3,12 +3,12 @@ Proton-JE
 
 > [!Important]
 > Proton-JE is no longer updated. The last release is `proton-je-11.0-20261027b-2`, on Proton Experimental
-> 20261027b. The patches carry on in [Proton-JE-GE](https://github.com/proton-je/proton-je-ge), GE-Proton with the
-> same Wine patches, and are proposed to GE-Proton itself as pull requests
-> ([#912](https://github.com/GloriousEggroll/proton-ge-custom/pull/912),
+> 20261027b. Its patches are in [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom/releases) since
+> GE-Proton11-12 ([#912](https://github.com/GloriousEggroll/proton-ge-custom/pull/912),
 > [#913](https://github.com/GloriousEggroll/proton-ge-custom/pull/913),
-> [#917](https://github.com/GloriousEggroll/proton-ge-custom/pull/917)). The write-ups in [`docs-je/`](docs-je)
-> stay here, and Proton-JE-GE links to them.
+> [#917](https://github.com/GloriousEggroll/proton-ge-custom/pull/917)), so use GE-Proton.
+> [Proton-JE-GE](https://github.com/proton-je/proton-je-ge), which carried them on GE-Proton before that, is no
+> longer updated either. The write-ups in [`docs-je/`](docs-je) stay here, and those pull requests link to them.
 
 Valve's [Proton Experimental](https://github.com/ValveSoftware/Proton/tree/experimental_11.0), built the way
 Valve builds Proton, with the patches I am trying to get into upstream Wine on top, seven commits for three Wine

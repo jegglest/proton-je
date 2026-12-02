@@ -6,8 +6,8 @@ description: Proton-JE is no longer updated (since 2026-11-01); only when the us
 # Mark a Proton-JE release as the latest
 
 > Proton-JE is no longer updated (decided 2026-11-01): the last release is `proton-je-11.0-20261027b-2`, and the
-> patches carry on in Proton-JE-GE (`~/repos/proton-je-ge`, skill `rebase-ge`). Run this only when the user asks
-> to revive Proton-JE.
+> patches are in GE-Proton since GE-Proton11-12 (Proton-JE-GE, which carried them before that, is no longer updated
+> either, since 2026-12-02). Run this only when the user asks to revive Proton-JE.
 
 Argument: the release tag, default the newest one (`gh release list --repo jegglest/proton-je --limit 1`).
 Building and installing a release is `/rebase-release`; this skill is the public "use this one" signal, given

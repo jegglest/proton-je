@@ -6,8 +6,8 @@ description: Proton-JE is no longer updated (since 2026-11-01); only when the us
 # A new Proton-JE release on a new Proton Experimental
 
 > Proton-JE is no longer updated (decided 2026-11-01): the last release is `proton-je-11.0-20261027b-2`, and the
-> patches carry on in Proton-JE-GE (`~/repos/proton-je-ge`, skill `rebase-ge`). Run this only when the user asks
-> to revive Proton-JE.
+> patches are in GE-Proton since GE-Proton11-12 (Proton-JE-GE, which carried them before that, is no longer updated
+> either, since 2026-12-02). Run this only when the user asks to revive Proton-JE.
 
 Layout: `~/repos/proton-je` is the Proton fork (branch `je-11.0`; remote `origin` = jegglest/proton-je over SSH,
 `valve` = ValveSoftware/Proton). `wine/` is the submodule: a full clone of jegglest/wine (branch `je-11.0`; remote
